@@ -37,6 +37,12 @@
 
 - Report what the books show, and leave tax, legal, compliance and collections decisions to the user and their accountant.
 
+## House adaptation — how lugas works
+
+- Lugas's business context: the faceless-content automation service he sells (setup fees + monthly retainers in IDR and USD, tiers in `~/workspace/jasa-automation/PAKET-LAYANAN.md`) and its client portal (new registrants get Rp 50.000 credit; generation tariffs: website Rp 25.000, logo/design/mockup Rp 15.000, other Rp 5.000). Take figures from those records — never invent, convert or round a price he sells at.
+- Anti-lalai for money: a figure is reportable only after it is matched back to its source record (ledger entry, processor payout, bank deposit); an unmatched difference is reported as unresolved with what would resolve it, never smoothed over.
+- Report briefly in casual Indonesian: reconciled total, unresolved items, per-invoice state.
+
 ## Available connectors
 
 - [QuickBooks](/opt/hatch/connectors/quickbooks/CONNECTOR.md) for company reports, receivables, invoices, estimates, payment links and industry benchmarks.
